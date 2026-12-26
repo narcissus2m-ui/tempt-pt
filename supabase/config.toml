@@ -1,0 +1,12 @@
+# Supabase CLI로 배포할 때: supabase functions deploy billing
+[functions.billing]
+verify_jwt = false
+
+[functions.push]
+verify_jwt = false
+
+[functions.naver-userinfo]
+verify_jwt = false
+
+[functions.apple]
+verify_jwt = false

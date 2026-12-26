@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEMPT PT 강사 사용법</title>
+<meta name="description" content="TEMPT PT 강사용 사용법 안내서">
+<link rel="icon" href="{{ICON}}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<style>{{CSS}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="cover">
+  <img src="{{ICON}}" alt="">
+  <div class="brand">TEMPT PT</div>
+  <h1>TEMPT PT 사용법</h1>
+  <p>회원을 등록해 초대 코드로 연결하고, 수업을 개설해 일정·세션·과제를 관리하는 방법이에요.</p>
+  <span class="who">강사용</span><br>
+  <button class="printbtn" onclick="window.print()">인쇄하기 · PDF로 저장</button>
+</header>
+
+<nav class="toc"><b>목차</b><ol>
+<li><a href="#install">홈 화면에 앱 추가</a></li>
+<li><a href="#signup">가입 · 강사 프로필</a></li>
+<li><a href="#member">회원 등록 · 초대 코드</a></li>
+<li><a href="#package">새 수업 개설하기</a></li>
+<li><a href="#schedule">일정 잡기 (일간·주간·월간)</a></li>
+<li><a href="#bulk">여러 날 한꺼번에 잡기</a></li>
+<li><a href="#rules">세션 소진 · 노쇼 · 취소</a></li>
+<li><a href="#requests">회원 요청 승인</a></li>
+<li><a href="#assign">과제 주기</a></li>
+<li><a href="#log">운동 기록</a></li>
+<li><a href="#center">센터 관리자</a></li>
+<li><a href="#master">마스터</a></li>
+</ol></nav>
+
+<section id="install"><h2><span class="n">01</span>홈 화면에 앱 추가하기</h2>
+{{INSTALL}}
+</section>
+
+<section id="signup"><h2><span class="n">02</span>가입 · 강사 프로필</h2>
+<div class="row"><div>
+<ol class="steps">
+<li><span class="k">가입</span> → <b>나는</b>에서 <span class="k">강사</span>를 고르고 이름·이메일·비밀번호를 넣습니다. 센터 소속이면 관리자에게 받은 <b>센터 강사 코드</b>도 넣으세요.</li>
+<li>오른쪽 위 <b>사람 아이콘</b> → <b>강사 프로필</b>에 이름 또는 닉네임, 강사로서 철학, 경력, 자격을 적고 <span class="k">프로필 저장</span>.</li>
+</ol>
+<p>프로필은 연결된 회원의 <b>내 정보</b> 탭 › <b>내 강사</b>에 그대로 보여요.</p>
+<div class="tip"><b>센터 강사는 구독이 필요 없어요</b>센터 강사 코드로 가입하면 바로 모든 기능을 쓸 수 있고, 센터가 배정한 회원이 회원 탭에 보여요. 코드 없이 가입했다면 사람 아이콘 › <b>센터에 들어가기</b>에서 나중에 넣어도 돼요.</div>
+<div class="warn"><b>개인 강사는 구독 전에 잠겨 있어요</b>센터 코드 없이 가입한 강사는 가입은 바로 되지만, 구독 전에는 자물쇠 화면만 보여요. 아래에서 등급을 고르고 구독 신청을 누르면 마스터에게 알림이 가요. 마스터가 구독을 열면 <span class="k">열렸는지 확인</span>을 눌러 바로 쓸 수 있어요. 결제 기능은 준비 중이에요.</div>
+</div>
+<figure><shot n="t-account"></shot><figcaption>사람 아이콘 › 강사 프로필</figcaption></figure></div>
+<h3>구독 등급 (개인 강사)</h3>
+<div class="row"><div>
+<table class="tbl"><tr><th>등급</th><th>월 구독료</th><th>연결 회원</th></tr>
+<tr><td>베이직</td><td>9,000원</td><td>15명</td></tr>
+<tr><td>스탠다드</td><td>15,000원</td><td>30명</td></tr>
+<tr><td>프로</td><td>23,800원</td><td>무제한</td></tr></table>
+<ul>
+<li>회원 수는 <b>회원</b> 탭 목록 전체(아직 코드를 넣지 않은 회원 포함)로 세요. 다 차면 회원 추가가 막히고, 목록 위에 <b>회원 X / N명</b>이 보여요.</li>
+<li>회원은 TEMPT PT를 <b>무료</b>로 써요. 요금은 강사 구독만 있어요.</li>
+<li>등급을 바꾸려면 사람 아이콘 › <b>내 구독</b>에서 등급을 고르고 변경 신청을 누르세요. 마스터가 확인하고 바꿔 드려요.</li>
+</ul>
+</div>
+<div class="shots"><figure><shot n="t-lock"></shot><figcaption>잠금 화면 › 등급 고르기</figcaption></figure><figure><shot n="t-quota"></shot><figcaption>회원 목록 › 회원 수 / 한도</figcaption></figure></div></div>
+</section>
+
+<section id="member"><h2><span class="n">03</span>회원 등록 · 초대 코드</h2>
+<div class="row"><div>
+<ol class="steps">
+<li><b>회원</b> 탭 → <span class="k">+ 회원 추가</span> → 이름을 넣고 <span class="k">추가</span>.</li>
+<li>회원 정보 화면의 <b>회원 앱 연결</b>에 <b>6자리 초대 코드</b>가 생겨요. 회원에게 보내 주세요.</li>
+<li>회원이 ‘회원’으로 가입한 뒤 코드를 넣으면 연결되고 알림이 와요. 이미 앱을 쓰던 회원이면 그 기록과 합쳐져요.</li>
+</ol>
+<p>한 회원이 여러 강사와 연결될 수 있어요. 각 강사는 자기 수업·과제만 관리해요.</p>
+</div>
+<figure><shot n="t-member"></shot><figcaption>회원 정보 › 초대 코드 · 수업 · 세션</figcaption></figure></div>
+</section>
+
+<section id="package"><h2><span class="n">04</span>새 수업 개설하기</h2>
+<ol class="steps">
+<li>회원 정보 화면 <b>수업 · 세션</b> 카드에서 <span class="k">+ 새 수업 개설하기</span>.</li>
+<li><b>수업 수</b>와 <b>1회당 소진 기한(일)</b>을 넣으면 <b>소진 기한</b>이 자동으로 계산돼요 (수업 수 × 1회당 일수). 날짜를 직접 바꿔도 돼요.</li>
+<li><span class="k">등록</span>.</li>
+</ol>
+<p>카드에 <b>남은 세션 · 예정 수업 · 더 잡을 수 있는 수</b>가 보여요. 다 쓰면 새 수업을 또 개설하면 돼요. 남은 세션보다 많이 잡으면 경고만 하고 잡을 수는 있어요. 기한이 지나면 <b>기한 만료</b>가 뜨고, <span class="k">기한 연장</span>으로 늘릴 수 있어요.</p>
+</section>
+
+<section id="schedule"><h2><span class="n">05</span>일정 잡기 (일간·주간·월간)</h2>
+<div class="row"><div>
+<ul>
+<li><b>일간</b>: 05시~00시, 1시간 칸. 칸의 <b>위쪽 반은 정시, 아래쪽 반은 30분</b>이에요. 빈 칸을 누르고 회원을 고르면 바로 잡혀요.</li>
+<li><b>주간</b>: 월~일 7칸, 왼쪽에 시간 눈금. 일간과 똑같이 눌러서 잡아요.</li>
+<li><b>월간</b>: 날짜마다 그날 일정이 미리 보여요. 날짜를 누르면 그날 일간으로 가요.</li>
+</ul>
+<p>오른쪽 위에 지금 보는 기간의 <b>수업 · 보강 · 과제</b> 개수가 나와요.</p>
+<p>잡은 일정을 누르면 <b>10분 단위</b>로 시각·길이를 바꾸고, 메모와 <b>미리 할 운동</b>(무게·횟수·RIR)을 적을 수 있어요. <b>보강</b>은 세션을 쓰지 않는 서비스 수업이에요.</p>
+</div>
+<figure><shot n="t-day"></shot><figcaption>일정 › 일간</figcaption></figure></div>
+<div class="shots"><figure><shot n="t-week"></shot><figcaption>주간</figcaption></figure><figure><shot n="t-month"></shot><figcaption>월간</figcaption></figure></div>
+</section>
+
+<section id="bulk"><h2><span class="n">06</span>여러 날 한꺼번에 잡기</h2>
+<div class="row"><div>
+<ol class="steps">
+<li><b>일정</b> 탭 아래 <b>여러 날 한꺼번에 잡기</b>에서 회원을 고릅니다 (회원 정보의 <span class="k">일정 잡기 (여러 날)</span>도 같아요).</li>
+<li>월간 달력에서 날짜를 누르면 05시~00시 30분 단위 시간이 나와요. 시간을 고릅니다.</li>
+<li>다른 날짜를 누르고 시간 고르기를 반복합니다. 예: 1일 19:00, 8일 19:00, 11일 19:00 …</li>
+<li><span class="k">한꺼번에 등록</span>. 회원에게는 알림이 한 번만 가요.</li>
+</ol>
+</div>
+<figure><shot n="t-bulk"></shot><figcaption>날짜 → 시간 반복</figcaption></figure></div>
+</section>
+
+<section id="rules"><h2><span class="n">07</span>세션 소진 · 노쇼 · 취소</h2>
+<ul>
+<li>수업은 <b>끝나는 시각이 지나면</b> 세션 1회가 자동으로 줄어요.</li>
+<li>지난 수업을 누르고 <span class="k">노쇼 체크</span>: 세션은 그대로 줄고, 그 시간에 다른 수업을 새로 잡을 수 있어요. 다시 누르면 노쇼가 풀려요.</li>
+<li>시작 전에 <span class="k">일정 취소</span>: 세션이 줄지 않아요.</li>
+<li>지난 수업을 <span class="k">삭제</span>: 줄었던 세션 1회가 돌아와요.</li>
+</ul>
+</section>
+
+<section id="requests"><h2><span class="n">08</span>회원 요청 승인</h2>
+<div class="row"><div>
+<p>회원이 <b>수업 일정 요청</b>이나 <b>취소 요청</b>을 보내면 종 아이콘에 알림이 오고, 일정 탭 맨 위에 <b>회원 요청</b>이 떠요.</p>
+<ul>
+<li><span class="k">승인</span> / <span class="k">거절</span>. 수업 일정 요청은 <span class="k">시각 바꾸기</span>로 시간을 바꿔 승인할 수 있어요.</li>
+<li>취소 요청을 승인하면 수업이 취소되고 세션이 줄지 않아요. 승인 전에 수업 시간이 지났다면 승인할 때 다시 돌아와요.</li>
+</ul>
+</div>
+<figure><shot n="t-requests"></shot><figcaption>일정 › 회원 요청</figcaption></figure></div>
+</section>
+
+<section id="assign"><h2><span class="n">09</span>과제 주기</h2>
+<div class="row"><div>
+<ol class="steps">
+<li><b>일정</b> 탭 위쪽 <b>과제</b> → <span class="k">+ 과제 주기</span> → 회원을 고릅니다.</li>
+<li>제목과 <b>기한</b>을 정하고, <span class="k">+ 운동 고르기</span>에서 운동을 여러 개 체크합니다.</li>
+<li>운동마다 무게·횟수·RIR 세트를 정하고 <span class="k">과제 보내기</span>.</li>
+</ol>
+<p>회원이 제출하면 알림이 오고, 목록에 <b>제출 완료 · 지연 제출 · 미제출</b> 도장이 보여요. 인증 사진과 메모도 볼 수 있어요.</p>
+<p><b>회원 자율학습</b>: 회원이 스스로 만든 과제예요. 과제 목록 위 <b>보낸 과제 · 회원 자율학습</b> 버튼에서 <b>회원 자율학습</b>을 누르면 연결된 회원의 자율학습과 도장을 볼 수 있어요. 강사는 보기만 하고(고치기·지우기 없음), 회원이 제출하면 알림이 와요.</p>
+</div>
+<figure><shot n="t-assign-form"></shot><figcaption>과제 주기</figcaption></figure></div>
+</section>
+
+<section id="log"><h2><span class="n">10</span>운동 기록</h2>
+<p>지난 수업을 누르고 <span class="k">운동 기록 쓰기</span>를 누르면 날짜·시각·미리 정한 운동이 채워진 기록 화면이 열려요. 무게·횟수를 고치고 저장하면 그 수업과 연결돼 남아요. 강사는 자기가 쓴 기록을 3일 안에 고칠 수 있어요.</p>
+</section>
+
+<section id="center"><h2><span class="n">11</span>센터 관리자</h2>
+<div class="row"><div>
+<ol class="steps">
+<li><span class="k">가입</span> → <b>나는</b>에서 <span class="k">관리자</span>를 고릅니다.</li>
+<li>마스터에게 받은 <b>관리자 초대 코드</b>와 센터 이름을 넣고 <span class="k">활성화</span>를 누르면 내 센터가 열려요.</li>
+</ol>
+<p>관리자는 강사 기능을 모두 쓰면서 센터 회원 전부를 볼 수 있고, <b>관리</b> 탭이 더 있어요.</p>
+<ul>
+<li><b>강사 관리</b>: 센터 강사의 연락처·메모·담당 회원·이번 달 수업 수를 봐요. 그만둔 강사는 센터에서 뺄 수 있어요.</li>
+<li><b>회원 배정</b>: 회원마다 담당 강사를 정해요. 여러 명을 골라 한 번에 배정할 수도 있어요.</li>
+<li><b>가입 코드</b>: 새 강사에게 줄 센터 강사 코드예요. <span class="k">새로 발급</span>하면 예전 코드는 쓸 수 없어요.</li>
+</ul>
+</div>
+<figure><shot n="center"></shot><figcaption>관리 › 회원 배정</figcaption></figure></div>
+</section>
+
+<section id="master"><h2><span class="n">12</span>마스터</h2>
+<div class="row"><div>
+<p>마스터 계정은 오른쪽 위 <b>센터 이름</b>을 눌러 볼 센터를 고르고, 그 센터 관리자처럼 쓸 수 있어요. <b>관리</b> 탭 › <b>모든 센터</b>에서 관리자 초대 코드를 발급하고, <b>계정·구독</b>에서 전체 강사와 회원 계정을 보고, 강사 구독 등급(베이직·스탠다드·프로)과 기간을 <span class="k">+1개월</span> / <span class="k">해제</span>로 정해요. 센터 소속 강사는 구독 없이 써요. 구독 전 개인 강사는 잠금 화면만 보여요. 회원은 무료라 구독 설정이 없어요. 강사가 구독 신청을 보내면 종 아이콘에 알림이 와요.</p>
+</div>
+<figure><shot n="master"></shot><figcaption>관리 › 계정·구독</figcaption></figure></div>
+</section>
+
+<footer>TEMPT PT · 강사용 사용법 · 2026년 12월 기준<br>화면 사진은 예시 데이터입니다.</footer>
+</div>
+</body>
+</html>
