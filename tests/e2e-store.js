@@ -184,7 +184,7 @@ const deleteMe = async (p) => {
   ok((await S.textContent("#tplan-line")).includes("명") && !/\d[\d,]*원/.test(await S.textContent("#tplan-line")), "스토어 앱 내 등급: 회원 수·기한만, 가격 없음");
   ok(!(await S.$("#tplan-btns")) && !(await S.$("#tplan-change")) && !(await S.$("#tplan-legal")), "스토어 앱 내 등급: 등급 바꾸기·카드·해지 버튼 없음");
   ok(!/서버 설정/.test(sheet) && !/환불 정책/.test(sheet), "스토어 앱: 서버 설정·환불 정책 없음");
-  ok((await S.getAttribute("#acct-legal a:has-text('개인정보처리방침')", "href")) === "https://narcissus2m-ui.github.io/tempt-pt/legal/privacy.html", "스토어 앱: 개인정보처리방침은 웹 주소로 열림");
+  ok((await S.getAttribute("#acct-legal a:has-text('개인정보처리방침')", "href")) === "https://tempt-fit.github.io/legal/privacy.html", "스토어 앱: 개인정보처리방침은 웹 주소로 열림");
   ok(!(await S.$("a[href*='guide/trainer.html']")), "스토어 앱: 결제 설명이 있는 강사용 안내서 링크 숨김");
   await overflowCheck(S, "440px 스토어 앱 계정 창"); await S.screenshot({ path: `${SHOTS}/store-account.png` });
   // 알림 생기면 푸시 트리거: 설정 전·pg_net 없어도 알림 저장은 그대로

@@ -619,7 +619,7 @@ const lsSet = (k, v) => { try { if (v == null) localStorage.removeItem(k); else 
 /* 스토어 앱(Capacitor로 감싼 안드로이드·iOS 앱)인지. 스토어 앱에서는 결제·가격·결제 안내를 보이지 않음(애플 3.1.3(f) 무료 독립 앱).
    강사 구독은 웹사이트에서만 결제. 안내서·약관은 웹 주소로 열어 휴대폰 브라우저에서 보임 */
 const STORE_APP = typeof window !== "undefined" && !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
-const WEB_BASE = "https://narcissus2m-ui.github.io/tempt-pt/";
+const WEB_BASE = "https://tempt-fit.github.io/";
 const webUrl = (p) => (STORE_APP ? WEB_BASE + p : p);
 const UPGRADE_HINT = STORE_APP ? "" : " 사람 아이콘 › 내 구독에서 등급을 올려 주세요.";
 /* 뒤로가기 (안드로이드 뒤로 버튼): 열린 창·하위 화면을 위에서부터 하나씩 닫음. 다 닫혔으면 App이 이전 탭으로 */

@@ -1,8 +1,8 @@
 # TEMPT PT
 
-센터 관리자·강사·회원이 함께 쓰는 운동·수업 관리 앱. 주소: https://narcissus2m-ui.github.io/tempt-pt/
+센터 관리자·강사·회원이 함께 쓰는 운동·수업 관리 앱. 주소: https://tempt-fit.github.io/
 
-`main`의 `index.html`이 그대로 공개되므로 `main`에 합치면 바로 반영됩니다.
+저장소: `tempt-fit/tempt-fit.github.io` (2026-12-26에 `narcissus2m-ui/tempt-pt`에서 옮김). `main`의 `index.html`이 그대로 공개되므로 `main`에 합치면 바로 반영됩니다.
 
 ## 계정
 | 계정 | 볼 수 있는 회원 | 구독 |
