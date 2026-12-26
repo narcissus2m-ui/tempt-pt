@@ -1,5 +1,3 @@
-# TEMPT PT
+# TEMPT PT (옮김)
 
-TEMPT PT 회원·트레이너용 운동 가이드 앱.
-
-주소: https://narcissus2m-ui.github.io/tempt-pt/
+앱과 소스는 https://github.com/tempt-fit/tempt-fit.github.io 로 옮겼습니다. 이 저장소는 예전 주소로 들어온 분에게 새 주소(https://tempt-fit.github.io/)를 안내하는 페이지만 둡니다.
